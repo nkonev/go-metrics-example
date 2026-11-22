@@ -10,3 +10,5 @@ Check targets (scrape)
 http://localhost:8428/targets
 
 curl -Ss http://localhost:2112/metrics | grep myapp_processed_ops_total
+
+![ripped](.markdown/ripped.png)
