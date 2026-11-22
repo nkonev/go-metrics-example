@@ -1,0 +1,9 @@
+!.gitignore
+.project
+.idea
+*.iml
+build
+test-results/
+playwright-report/
+__debug_bin*
+*.log
