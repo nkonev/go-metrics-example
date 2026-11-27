@@ -12,3 +12,5 @@ http://localhost:8428/targets
 curl -Ss http://localhost:2112/metrics | grep myapp_processed_ops_total
 
 ![ripped](.markdown/ripped.png)
+
+Dashboards [example](https://github.com/VictoriaMetrics/VictoriaMetrics/blob/master/app/vmui/packages/vmui/public/dashboards/perJobUsage.json), [doc](https://github.com/VictoriaMetrics/VictoriaMetrics/tree/master/app/vmui#predefined-dashboards)
